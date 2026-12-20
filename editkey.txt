@@ -1,0 +1,7 @@
+{
+  "format": "iron-tournament-aes-256-gcm-v1",
+  "iterations": 310000,
+  "salt": "",
+  "iv": "",
+  "ciphertext": ""
+}
