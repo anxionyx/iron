@@ -1,7 +1,7 @@
 {
   "format": "iron-tournament-aes-256-gcm-v1",
   "iterations": 310000,
-  "salt": "",
-  "iv": "",
-  "ciphertext": ""
+  "salt": "a0RzHLRDJJmuDi6Ii9uMeg==",
+  "iv": "5fphbVh4BQe4weqP",
+  "ciphertext": "j6VVs3KDRhSkc0oCsNAnKGJ4/WrybiX12MRS/d95KkDIhDfAN+4NC0zirc0TiTZoTaCgFWuSU2zMW7tCmAMF4eGKlVYrUuuLfK9mnSsw"
 }
