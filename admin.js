@@ -37,8 +37,8 @@ async function redis(token,command){
 }
 async function load(){
   const result=await redis(writeToken,['GET',cfg.scoreKey]);
-  const s=result?JSON.parse(result):{zzc:2,hzx:2};
-  $('zzc').value=s.zzc??2;$('hzx').value=s.hzx??2;
+  const s=result?JSON.parse(result):{zzc:0,hzx:0};
+  $('zzc').value=s.zzc??0;$('hzx').value=s.hzx??0;
 }
 $('unlock').onclick=async()=>{
   const s=$('lock-status');s.textContent='Loading encrypted key...';
